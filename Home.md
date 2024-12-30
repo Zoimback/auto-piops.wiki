@@ -1,23 +1,11 @@
 
-### AutoPiOps: Automatización y Gestión DevOps en Raspberry Pi
+Pipeline CI/CD para la automatización del ciclo de vida de desarrollo y despliegue, diseñada para gestionar entornos de desarrollo y producción de manera eficiente. Esta pipeline incluye las siguientes funcionalidades:
 
-AutoPiOps es un proyecto orientado a la automatización y gestión de configuraciones en servidores utilizando herramientas de DevOps. El objetivo principal es implementar un pipeline completo que gestione el aprovisionamiento, la configuración y el despliegue de servicios en una Raspberry Pi, aprovechando tecnologías como Ansible y Jenkins.
-
-Características Principales:
-
-* Automatización de Configuraciones: Gestión de servidores con roles reutilizables de Ansible.
-* Pipeline CI/CD: Integración y despliegue continuo con Jenkins, usando scripts Groovy para los pipelines.
-* Gestión Modular: Separación clara entre entornos de desarrollo, staging y producción.
-* Escalabilidad: Diseñado para ser ampliado y reutilizado en otros entornos o infraestructuras.
-
-Herramientas Utilizadas:
-
-* Ansible: Para la gestión de configuración y orquestación de servidores.
-* Jenkins: Para la implementación de pipelines de integración y despliegue continuo.
-* Bash Scripts: Para tareas repetitivas como despliegues y validaciones.
-
-Casos de Uso:
-
-* Automatizar configuraciones y despliegues en dispositivos pequeños como la Raspberry Pi.
-* Crear un entorno DevOps para aprender y practicar flujos de trabajo CI/CD.
-* Servir como base para implementar proyectos más complejos en infraestructura auto-gestionada.
+> Clonación de código desde el repositorio.
+> Compilación del proyecto para garantizar la construcción correcta de los artefactos.
+> Ejecución de pruebas automatizadas, asegurando la calidad del código antes del despliegue.
+> Análisis de código estático utilizando SonarQube, identificando vulnerabilidades, bugs y deuda técnica.
+> Despliegue automatizado según el entorno seleccionado (desarrollo o producción).
+> Registro en una base de datos de despliegues, proporcionando trazabilidad de versiones.
+> Notificaciones automatizadas al equipo para reportar el estado del pipeline.
+Esta pipeline es modular y escalable, permitiendo integraciones adicionales y personalizaciones según las necesidades del proyecto. Ideal para proyectos que priorizan la calidad del código, la automatización y la trazabilidad en entornos DevOps.stionada.
