@@ -1,0 +1,27 @@
+version: "1.0"
+
+ci:
+  pipeline:
+    name: "Pipeline CI/CD"
+    stages:
+      - checkout
+      - build
+      - test
+      - deploy
+
+  environment:
+    name: "development"
+    docker_image: "node:latest"
+    variables:
+      APP_ENV: "dev"
+      DATABASE_URL: "postgres://user:password@db:5432/app"
+
+  notifications:
+    enabled: true
+    slack_channel: "#devops-alerts"
+    email: "team@example.com"
+
+deploy:
+  strategy: "blue-green"
+  server: "production-server"
+  restart_policy: "always"
