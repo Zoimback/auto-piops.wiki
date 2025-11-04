@@ -23,9 +23,9 @@ A continuación se detallarán los pasos a seguir para la correcta configuració
 
 Token de GitHub
 Para este paso deberemos ingresar en nuestra cuenta de [GitHub](https://github.com/). Al clicar en nuestra foto de perfil nos aparecerá otro menú. Deberemos clicar en settings.
+![Imagen de Settings](images\Configuración_Settings.png)
 
-
-	En el siguiente menú nos vamos hasta abajo, deberemos clicar en Developer settings.
+En el siguiente menú nos vamos hasta abajo, deberemos clicar en Developer settings.
 
 Nuevamente se nos abrirá otro menú, clicaremos en Personal acces tokens > tokens (classic).
 
