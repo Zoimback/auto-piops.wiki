@@ -1,14 +1,8 @@
 # Configuración Jenkins
 Documentación para la configuración de Jenkins para el servicio de AutoPiops.
 
-Configuración Jenkins	1
-Requisitos	3
-
-
-
 ## Requisitos
 Para la configuración adecuada de Jenkis para el uso de AutoPiops es de:
-
 
 Tener Jenkins instalado
 Tener los siguientes Plugins de Github:
@@ -16,7 +10,6 @@ Tener los siguientes Plugins de Github:
 [Git Client](https://plugins.jenkins.io/git-client/)
 [GitHub](https://plugins.jenkins.io/github/)
 Generar un token de acceso para GitHub, en una cuenta con permisos adecuados.
-
 
 ## Pasos
 A continuación se detallarán los pasos a seguir para la correcta configuración de Jenkins.
