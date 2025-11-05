@@ -42,3 +42,22 @@ Para insertar las credenciales en Jenkins, deberemos ir a la página principal d
 ![Credenciales Globales](https://github.com/user-attachments/assets/6aba85bc-f2c4-46f2-879d-19418fca91b5)
 
 Debemos elegir una credencial de tipo Username with password. Le indicamos el nombre de usuario y en password el token, y ya estaría creada la credencial.
+
+### Configuración Pipeline Org
+
+PAra confiugurar una pipeline de estilo organización, deberemos ir a la pápina de Jenkins. Allí pulsamos en **"Nueva tarea"**  y **"Organization Folder"** e indicamos el nombre.
+
+
+En el siguiente apartado deberemos indicar el display name, y en Projects es importante seleccinar Github Organization. Configuraremos nuestras credenciales (La api no es necesaria indicarsela, cuado guardemos automáticamente se pone) y demás parámetros.
+
+![Github Organization Configuration](https://github.com/user-attachments/assets/067dac4c-0439-43a0-ac17-5e71c42ef590)
+
+Importante indicar donde se encuentra el Jenkinsfile en los repositorios de nuestra organización.
+
+En mi caso utilizo una Shared Library, por lo tanto le pondré un nombre y configuraré las credenciales, el nombre del repositorio y el Library Path.
+
+![Shared Library Configuration](https://github.com/user-attachments/assets/d966704d-579b-4b7b-a951-f8aa101800d4)
+
+Y ya nos estará escaneando nuestros proyectos del repositorio!
+
+![Escaneado](https://github.com/user-attachments/assets/e9237334-d313-4203-a7bc-6d10e83a1461)
